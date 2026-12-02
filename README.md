@@ -91,6 +91,13 @@ Sheets uses Travis-CI for Continuous Integration.
 
 [![Code Climate](https://codeclimate.com/github/bspaulding/Sheets.png)](https://codeclimate.com/github/bspaulding/Sheets)
 
+Releasing
+----------
+
+1. Bump `VERSION` in `lib/sheets/version.rb` and merge to `master` once CI is green.
+2. From `master`, run `gem signin` (once), then `bundle exec rake release`. This builds the gem, tags `vX.Y.Z`, pushes the tag, and runs `gem push` (an MFA OTP may be required).
+3. Verify the new version at https://rubygems.org/gems/sheets.
+
 License
 ----------
 
