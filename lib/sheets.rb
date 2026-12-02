@@ -13,6 +13,8 @@ end
 
 lib_path = File.expand_path(File.dirname(__FILE__))
 
+require File.join lib_path, 'sheets', 'version.rb'
+
 # Load Parsers
 require File.join lib_path, 'sheets', 'parseable.rb'
 require File.join lib_path, 'sheets', 'parsers', 'base.rb'
