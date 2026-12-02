@@ -15,7 +15,7 @@ Gem::Specification.new do |s|
   s.rubyforge_project = "sheets"
 
   s.add_dependency('spreadsheet', '~>1.3')
-  s.add_dependency('rubyzip', '~>2.3')
+  s.add_dependency('rubyzip', '>= 3.4.0', '< 4')
   s.add_dependency('nokogiri', '~>1.16')
   s.add_dependency('csv')
 
